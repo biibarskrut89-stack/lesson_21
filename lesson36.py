@@ -1,3 +1,4 @@
+# Версия из main
 class PhoneBook:
     def __init__(self):
         self.kontakty = {}
