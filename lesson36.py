@@ -68,3 +68,4 @@ while True:
         break
     else:
         print("не понял введи цифруу от 1 до 6")
+print("Тестовая ветка")
